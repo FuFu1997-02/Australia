@@ -226,11 +226,11 @@
 
         <div class="grid grid-cols-2 gap-3 pt-3 border-t border-white/25 text-sm">
           <div>
-            <p class="text-xs opacity-85">芙 芙 已付</p>
+            <p class="text-xs opacity-85">旅伴 A 已付</p>
             <p class="font-bold">NT$ {{ formatNum(Math.round(totalPaidByA)) }}</p>
           </div>
           <div>
-            <p class="text-xs opacity-85">秀 秀 已付</p>
+            <p class="text-xs opacity-85">旅伴 B 已付</p>
             <p class="font-bold">NT$ {{ formatNum(Math.round(totalPaidByB)) }}</p>
           </div>
         </div>
@@ -277,8 +277,8 @@
             <div v-else>
               <label class="block text-xs text-slate-500 mb-1">誰付款</label>
               <select v-model="newExp.payer" class="w-full p-2.5 border border-slate-200 rounded-xl bg-white focus:outline-sky-500">
-                <option value="芙 芙">芙 芙</option>
-                <option value="秀 秀">秀 秀</option>
+                <option value="旅伴 A">旅伴 A</option>
+                <option value="旅伴 B">旅伴 B</option>
               </select>
             </div>
           </div>
@@ -287,8 +287,8 @@
           <div v-if="newExp.category === '__custom__'">
             <label class="block text-xs text-slate-500 mb-1">誰付款</label>
             <select v-model="newExp.payer" class="w-full p-2.5 border border-slate-200 rounded-xl bg-white focus:outline-sky-500">
-              <option value="芙 芙">芙 芙</option>
-              <option value="秀 秀">秀 秀</option>
+              <option value="旅伴 A">旅伴 A</option>
+              <option value="旅伴 B">旅伴 B</option>
             </select>
           </div>
 
@@ -350,7 +350,6 @@
         </div>
       </div>
     </div>
-
     <!-- ==================== 第四頁：行李準備 ==================== -->
     <div v-if="currentTab === 'packing'" class="space-y-4">
       <!-- 進度條 -->
